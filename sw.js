@@ -1,4 +1,4 @@
-const CACHE = 'committee-book-v3';
+const CACHE = 'committee-book-v4';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 const EXTRA = [
   'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js',
